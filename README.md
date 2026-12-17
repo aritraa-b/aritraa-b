@@ -1,13 +1,26 @@
-## Hi, I'm Aritra 👋
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
+  <img alt="Aritra Bera: software engineer fluent in game development and cloud computing. Animated title card: a black hole whose accretion disk is drawn from a year of GitHub contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+</picture>
+</p>
 
-Game developer working in **Unity and C#**, and a Computer Science undergraduate at
-Lovely Professional University. I like gameplay systems that feel good *and*
-hold up under the hood: combat, AI, save systems, and the tools behind them.
+## <img src="./assets/icons/orbit.svg" width="26" height="26" alt=""> Hi, I'm Aritra
 
-I'm now extending into **backend and cloud engineering** by building the
-services and pipelines that games run on.
+Software engineer working across **game development** and **cloud computing**.
 
-### 🎮 Featured
+- <img src="./assets/icons/cap.svg" width="16" height="16" alt="Education"> B.Tech CSE, Lovely Professional University
+- <img src="./assets/icons/gamepad.svg" width="16" height="16" alt="Game development"> Building in **Unity and C#**: combat, AI, save systems and the tools behind them
+- <img src="./assets/icons/cloud.svg" width="16" height="16" alt="Cloud computing"> Building on **Azure**: serverless APIs, real-time messaging, sign-in and sandboxed compute
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-loadout-dark.svg">
+  <img alt="Mission loadout. Class: software engineer; base: B.Tech CSE at Lovely Professional University, West Bengal, India. Engine Unity with URP; main language C#; web TypeScript; cloud Azure; tools Blender, Figma and Git; learning AWS, Terraform, PostgreSQL and Docker. Main quest: ship Relics of the Lost Island. Side quest: a game backend with cloud saves and leaderboards." src="./assets/singularity-loadout-light.svg" width="100%">
+</picture>
+</p>
+
+### <img src="./assets/icons/rocket.svg" width="22" height="22" alt=""> Featured
 
 <!-- Add once published:
 - **Relics of the Lost Island** — third-person action-adventure in Unity (URP) · [Play](ITCH_URL) · [Video](VIDEO_URL) · [Code](REPO_URL)
@@ -16,18 +29,27 @@ services and pipelines that games run on.
   <!-- add " · [Live demo](https://realtime-editor-aritra.netlify.app)" once the secured backend is deployed -->
 - **[FiniteTime](https://github.com/aritraa-b/FiniteTime)** — animated 100-year rotating clock in vanilla JavaScript · [Live demo](https://aritraa-b.github.io/FiniteTime/)
 
-### 🛠️ Working with
+### <img src="./assets/icons/wrench.svg" width="22" height="22" alt=""> Working with
 
-**Game:** Unity · C# · URP · Blender · TextMeshPro  
-**Cloud & backend:** Azure (Functions, SignalR, Storage, Container Instances, Entra ID) · Node.js · TypeScript · React · GitHub Actions  
+**Game development:** Unity · C# · URP · Blender · TextMeshPro  
+**Cloud computing:** Azure (Functions, SignalR, Storage, Container Instances, Entra ID) · Node.js · TypeScript · React · GitHub Actions  
 **Learning next:** AWS · Terraform · PostgreSQL · Docker
 
-### 🔭 Currently
+### <img src="./assets/icons/radar.svg" width="22" height="22" alt=""> Currently
 
 - Finishing and documenting *Relics of the Lost Island* for release
 - Next: a game backend (leaderboards, cloud saves) with infrastructure as code
 
 <!-- Add when ready:
-### 📫 Elsewhere
+### <img src="./assets/icons/link.svg" width="22" height="22" alt=""> Elsewhere
 [LinkedIn](LINKEDIN_URL) · [itch.io](ITCH_URL)
 -->
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
+  <img alt="End of transmission. See you in the next level." src="./assets/singularity-end-light.svg" width="100%">
+</picture>
+</p>
+
+<p align="center"><sub>Animated artwork: black-hole banner and footer adapted from the Singularity template, Loadout panel original. Template: <a href="https://github.com/Dr-At0mic/README-Templates">README Templates</a>.</sub></p>
