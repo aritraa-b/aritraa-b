@@ -40,10 +40,11 @@ Software engineer working across **game development** and **cloud computing**.
 - Finishing and documenting *Relics of the Lost Island* for release
 - Next: a game backend (leaderboards, cloud saves) with infrastructure as code
 
-<!-- Add when ready:
 ### <img src="./assets/icons/link.svg" width="22" height="22" alt=""> Elsewhere
-[LinkedIn](LINKEDIN_URL) · [itch.io](ITCH_URL)
--->
+
+[LinkedIn](https://www.linkedin.com/in/aritrabera2004/)
+<!-- add " · [itch.io](ITCH_URL)" once a game is published -->
+
 
 <p align="center">
 <picture>
