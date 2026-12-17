@@ -12,12 +12,15 @@ services and pipelines that games run on.
 <!-- Add once published:
 - **Relics of the Lost Island** — third-person action-adventure in Unity (URP) · [Play](ITCH_URL) · [Video](VIDEO_URL) · [Code](REPO_URL)
 -->
+- **[collab-editor](https://github.com/aritraa-b/collab-editor)** — real-time collaborative code editor on Azure: React + TypeScript, Azure Functions, SignalR rooms, Entra ID sign-in, sandboxed code runs in Container Instances, CI and unit tests
+  <!-- add " · [Live demo](https://realtime-editor-aritra.netlify.app)" once the secured backend is deployed -->
 - **[FiniteTime](https://github.com/aritraa-b/FiniteTime)** — animated 100-year rotating clock in vanilla JavaScript · [Live demo](https://aritraa-b.github.io/FiniteTime/)
 
 ### 🛠️ Working with
 
 **Game:** Unity · C# · URP · Blender · TextMeshPro  
-**Learning by building:** Python · PostgreSQL · Docker · AWS · Terraform · GitHub Actions
+**Cloud & backend:** Azure (Functions, SignalR, Storage, Container Instances, Entra ID) · Node.js · TypeScript · React · GitHub Actions  
+**Learning next:** AWS · Terraform · PostgreSQL · Docker
 
 ### 🔭 Currently
 
