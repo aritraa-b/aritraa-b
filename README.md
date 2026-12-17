@@ -12,8 +12,7 @@ services and pipelines that games run on.
 <!-- Add once published:
 - **Relics of the Lost Island** — third-person action-adventure in Unity (URP) · [Play](ITCH_URL) · [Video](VIDEO_URL) · [Code](REPO_URL)
 -->
-- **[FiniteTime](https://github.com/aritraa-b/FiniteTime)** — animated 100-year rotating clock in vanilla JavaScript
-  <!-- add " · [Live demo](https://aritraa-b.github.io/FiniteTime/)" once GitHub Pages is enabled -->
+- **[FiniteTime](https://github.com/aritraa-b/FiniteTime)** — animated 100-year rotating clock in vanilla JavaScript · [Live demo](https://aritraa-b.github.io/FiniteTime/)
 
 ### 🛠️ Working with
 
