@@ -16,7 +16,7 @@ Software engineer working across **game development** and **cloud computing**.
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-loadout-dark.svg">
-  <img alt="Mission loadout. Class: software engineer; base: B.Tech CSE at Lovely Professional University, West Bengal, India. Engine Unity with URP; main language C#; web TypeScript; cloud Azure; tools Blender, Figma and Git; learning AWS, Terraform, PostgreSQL and Docker. Main quest: ship Relics of the Lost Island. Side quest: a game backend with cloud saves and leaderboards." src="./assets/singularity-loadout-light.svg" width="100%">
+  <img alt="Mission loadout. Class: software engineer; base: B.Tech CSE at Lovely Professional University, West Bengal, India. Engine Unity with URP; main language C#; web TypeScript; cloud Azure; tools Blender, Figma and Git. Main quest: ship Relics of the Lost Island. Side quest: a game backend with cloud saves and leaderboards." src="./assets/singularity-loadout-light.svg" width="100%">
 </picture>
 </p>
 
