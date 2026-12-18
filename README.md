@@ -37,7 +37,6 @@ Software engineer working across **game development** and **cloud computing**.
 ### <img src="./assets/icons/radar.svg" width="22" height="22" alt=""> Currently
 
 - Finishing and documenting *Relics of the Lost Island* for release
-- Next: a game backend (leaderboards, cloud saves) with infrastructure as code
 
 ### <img src="./assets/icons/link.svg" width="22" height="22" alt=""> Elsewhere
 
