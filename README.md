@@ -32,8 +32,7 @@ Software engineer working across **game development** and **cloud computing**.
 ### <img src="./assets/icons/wrench.svg" width="22" height="22" alt=""> Working with
 
 **Game development:** Unity · C# · URP · Blender · TextMeshPro  
-**Cloud computing:** Azure (Functions, SignalR, Storage, Container Instances, Entra ID) · Node.js · TypeScript · React · GitHub Actions  
-**Learning next:** AWS · Terraform · PostgreSQL · Docker
+**Cloud computing:** Azure (Functions, SignalR, Storage, Container Instances, Entra ID) · Node.js · TypeScript · React · GitHub Actions
 
 ### <img src="./assets/icons/radar.svg" width="22" height="22" alt=""> Currently
 
