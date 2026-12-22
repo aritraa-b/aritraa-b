@@ -35,8 +35,7 @@ Software engineer working across **game development** and **cloud computing**.
 
 ### <img src="./assets/icons/link.svg" width="22" height="22" alt=""> Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/bera-aritra)
-<!-- add " · [itch.io](ITCH_URL)" once a game is published -->
+[LinkedIn](https://www.linkedin.com/in/bera-aritra) · [itch.io](https://ariitra.itch.io)
 
 
 <p align="center">
