@@ -22,9 +22,7 @@ Software engineer working across **game development** and **cloud computing**.
 
 ### <img src="./assets/icons/rocket.svg" width="22" height="22" alt=""> Featured
 
-<!-- Add once published:
-- **Relics of the Lost Island** — third-person action-adventure in Unity (URP) · [Play](ITCH_URL) · [Video](VIDEO_URL) · [Code](REPO_URL)
--->
+- **[Relics of the Lost Island](https://github.com/aritraa-b/relics-of-the-lost-island-portfolio)** — third-person action-adventure in Unity 6 (URP) and C#: four regions, six weapons, puzzles and a three-phase boss · [Play free](https://ariitra.itch.io/relics-of-the-lost-island) · [Trailer](https://youtu.be/Nj5H5BsUoIc) · [Code](https://github.com/aritraa-b/relics-of-the-lost-island-portfolio)
 - **[The Silent Frequency](https://github.com/aritraa-b/the-silent-frequency)** — psychological horror game in three chapters, Unity 6 (URP) and C#: creatures that hunt by sound, generated chapters, automated playtests · [Play free](https://ariitra.itch.io/the-silent-frequency) · [Trailer](https://youtu.be/2Mow9B_2quY)
 - **[collab-editor](https://github.com/aritraa-b/collab-editor)** — real-time collaborative code editor on Azure: React + TypeScript, Azure Functions, SignalR rooms, Entra ID sign-in, sandboxed code runs in Container Instances, CI and unit tests
   <!-- add " · [Live demo](https://realtime-editor-aritra.netlify.app)" once the secured backend is deployed -->
@@ -34,10 +32,6 @@ Software engineer working across **game development** and **cloud computing**.
 
 **Game development:** Unity · C# · URP · Blender · TextMeshPro  
 **Cloud computing:** Azure (Functions, SignalR, Storage, Container Instances, Entra ID) · Node.js · TypeScript · React · GitHub Actions
-
-### <img src="./assets/icons/radar.svg" width="22" height="22" alt=""> Currently
-
-- Finishing and documenting *Relics of the Lost Island* for release
 
 ### <img src="./assets/icons/link.svg" width="22" height="22" alt=""> Elsewhere
 
