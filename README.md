@@ -26,7 +26,6 @@ Software engineer working across **game development** and **cloud computing**.
 - **[The Silent Frequency](https://github.com/aritraa-b/the-silent-frequency)** — psychological horror game in three chapters, Unity 6 (URP) and C#: creatures that hunt by sound, generated chapters, automated playtests · [Play free](https://ariitra.itch.io/the-silent-frequency) · [Trailer](https://youtu.be/2Mow9B_2quY)
 - **[collab-editor](https://github.com/aritraa-b/collab-editor)** — real-time collaborative code editor on Azure: React + TypeScript, Azure Functions, SignalR rooms, Entra ID sign-in, sandboxed code runs in Container Instances, CI and unit tests
   <!-- add " · [Live demo](https://realtime-editor-aritra.netlify.app)" once the secured backend is deployed -->
-- **[FiniteTime](https://github.com/aritraa-b/FiniteTime)** — animated 100-year rotating clock in vanilla JavaScript · [Live demo](https://aritraa-b.github.io/FiniteTime/)
 
 ### <img src="./assets/icons/wrench.svg" width="22" height="22" alt=""> Working with
 
